@@ -7,3 +7,5 @@
 - 在SQL优化上来说，将查询语句中的过滤表达式计算尽可能下推到距离数据源最近的地方，以尽早完成数据的过滤， 再做聚合等操作。
 - 在SQL中，谓词就是返回boolean值即true和false的函数，或是隐式转换为bool的函数。
   - SQL中的谓词主要有 LIKE、BETWEEN、IS NULL、IS NOT NULL、IN、EXISTS
+
+![黄色为下推型架构](https://pic1.zhimg.com/80/v2-aa71346a403d9cd71fa3a288d71e54fc_720w.webp)
