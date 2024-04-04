@@ -11,3 +11,7 @@
 ![黄色为下推型架构](https://pic1.zhimg.com/80/v2-aa71346a403d9cd71fa3a288d71e54fc_720w.webp)
 
 一系列SQL ON Hadoop的解析语法树时都在谓词下推方面作出了优化(如Hive SQL和Spark SQL)
+
+
+# Ref
+https://docs.pingcap.com/zh/tidb/dev/predicate-push-down
