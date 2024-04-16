@@ -5,7 +5,7 @@ https://www.snowflake.com/guides/lambda-architecture/
 # feats
 - Reliability
 - Scalability
-- Popularity
+- Popularity: 当前主流
 
 # Drawback
 - Duplicate transformation code
