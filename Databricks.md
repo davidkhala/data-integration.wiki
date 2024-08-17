@@ -8,31 +8,29 @@ Databricks is [Delta Architecture](https://tinalekse.substack.com/p/lambda-kappa
 
 
 # Databricks Cloud
-# Community Cloud
+## Community Cloud
 
 Community Edition is a limited, single node version of Databricks for personal or educational use.
 
 My workspaces
 - https://community.cloud.databricks.com/?o=4222148548437687
 - https://community.cloud.databricks.com/?o=1347980698165620
-## Limit
+### Limit
 - No **Workflows** in SaaS GUI
 
 
-# Premium Cloud
+## Premium Cloud
 select cloud provider to deploy
 
-
-## GCP
-https://accounts.gcp.databricks.com/workspaces
-- Asia available region: `asia-northeast1` Tokyo, `asia-south1` Mumbai, `asia-southeast1` Singapore. No Hongkong region.
-
-My workspaces
-- https://227159475115938.8.gcp.databricks.com/?o=227159475115938
+- [GCP](https://github.com/davidkhala/gcp-collections/wiki/Marketplace#databricks)
 
 # Pricing
-
-
+k8s cluster is hidden price in Premium Cloud deployment
+## Cleanup k8s
+delete related k8s cluster manually will not help.
+- Each Databricks declares at least one cluster.
+- After manually delete, it will provision a new one.
+- To achieve this, you have to delete the Databricks workspace
 ## PAYG
 - $1 per Databricks consumption unit.
 
