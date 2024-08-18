@@ -13,8 +13,8 @@ Databricks is [Delta Architecture](https://tinalekse.substack.com/p/lambda-kappa
 Community Edition is a limited, single node version of Databricks for personal or educational use.
 
 My workspaces
-- https://community.cloud.databricks.com/?o=4222148548437687
-- https://community.cloud.databricks.com/?o=1347980698165620
+- https://community.cloud.databricks.com/?o=3468783712832931
+
 ### Limit
 - No **Workflows** in SaaS GUI
 - cluster will be automatically terminated after 60 minutes of inactivity.
