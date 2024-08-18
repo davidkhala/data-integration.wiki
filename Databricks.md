@@ -20,7 +20,7 @@ My workspaces
 - cluster will be automatically terminated after 60 minutes of inactivity.
   - terminated: it shows as stopped, but cannot be restarted
   - `Cluster Start feature is currently disabled.`
-  - Alternative: you have to clone the terminated cluster. Then cleanup the terminated
+  - You have to clone the terminated cluster(but **databases in catelog will be cloned along**). Then cleanup the terminated
    
 
 
