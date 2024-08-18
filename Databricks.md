@@ -13,7 +13,7 @@ Databricks is [Delta Architecture](https://tinalekse.substack.com/p/lambda-kappa
 Community Edition is a limited, single node version of Databricks for personal or educational use.
 
 My workspaces
-- https://community.cloud.databricks.com/?o=3468783712832931
+- https://community.cloud.databricks.com/?o=3468783712832931 (davidkhala@gmail.com)
 
 ### Limit
 - No **Workflows** in SaaS GUI
