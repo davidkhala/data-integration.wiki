@@ -74,3 +74,6 @@ Compared to classic, the current Delta Live Tables tier is Serverless
   - 44 vcpu, 336 GB memory
   - 11 r3.xlarge (1 driver, 10 workers) 
 - Databricks Runtime 3.0
+
+## Docs
+[Delta Spark/Scala API](https://docs.delta.io/latest/api/scala/spark/io/delta/index.html)
