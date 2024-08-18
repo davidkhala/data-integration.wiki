@@ -17,6 +17,11 @@ My workspaces
 - https://community.cloud.databricks.com/?o=1347980698165620
 ### Limit
 - No **Workflows** in SaaS GUI
+- cluster will be automatically terminated after 60 minutes of inactivity.
+  - terminated: it shows as stopped, but cannot be restarted
+  - `Cluster Start feature is currently disabled.`
+   
+
 
 
 ## Premium Cloud
