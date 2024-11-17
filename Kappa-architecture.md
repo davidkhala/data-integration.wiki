@@ -18,3 +18,7 @@ Costly infrastructure with scalability issues:
 - Storing big data in an event streaming platform can be costly. 
 - Solutions
   - use data lake approach from your cloud provider (like [AWS](https://nexocode.com/blog/posts/top-benefits-of-aws-cloud-computing/) S3 or GCP Google Cloud Storage).
+
+# Vendors
+- Apache Flink
+
