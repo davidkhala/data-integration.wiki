@@ -28,3 +28,6 @@ Serving Layer merges results from both batch and speed layers
 - Duplicate transformation code
 - 2 platforms (Batch and Speed) to manage, including reconciling discrepancies
 
+# Vendors
+- Apache Storm
+
