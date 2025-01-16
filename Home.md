@@ -4,7 +4,7 @@ Stream vs Batch
 - Streaming format: for sending an arbitrary length sequence. like iterator with lazy execution in yield
   - Cons
     - > The format must be processed from start to end, and does not support random access
-    - For statistics, it needs windowing in stream analytics
+    - For statistics, it needs windowing, cursor in stream analytics
 - Batch format: for serializing a fixed number of record batches. Supports random access
   - aka. File format
   - It is very useful when used with memory maps
