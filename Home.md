@@ -2,6 +2,8 @@ Welcome to the data-integration wiki!
 
 Stream vs Batch
 - Streaming format: for sending an arbitrary length sequence. like iterator with lazy execution in yield
+  - Pros
+    - The most real-time. 
   - Cons
     - > The format must be processed from start to end, and does not support random access
     - For statistics, it needs windowing, cursor in stream analytics
