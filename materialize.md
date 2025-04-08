@@ -7,7 +7,7 @@
 [Core Techs](https://www.modb.pro/db/377594)
 - Timely Dataflow
   - 2014 年开源
-  - Used in Cyclical Operations
+  - Used in Cyclical Operations 有向有环图
 - Differential Dataflow
 
 
