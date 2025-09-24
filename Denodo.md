@@ -25,3 +25,7 @@ Tech partner
 ## Denodo Express
 the community edition
 - [download](https://community.denodo.com/express/download)
+
+## [Denodo Harbor Registry](https://harbor.open.denodo.com/harbor/projects)
+The public container registry
+- TODO: user guide
