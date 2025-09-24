@@ -12,3 +12,8 @@ The Scheduler module is a complementary tool that allows scheduling batch tasks 
 ## module: Virtual DataPort
 The Virtual DataPort module provides **real-time** integration of any relevant information for the company, whatever its origin, format, and structure level.
 - disk size: 2.71 GB
+
+
+# Community
+Tech partner
+- [Denodo and BI Tools](https://community.denodo.com/kb/en/view/document/Denodo%20and%20BI%20Tools?utm_source=community_getstarted&utm_medium=denodo_community&utm_campaign=getstarted)
