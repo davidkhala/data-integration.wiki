@@ -14,6 +14,9 @@ The Virtual DataPort module provides **real-time** integration of any relevant i
 - disk size: 2.71 GB
 
 
+## Data Marketplace
+[Docs](https://community.denodo.com/docs/html/browse/latest/en/vdp/data_catalog/introducing_the_data_catalog/introducing_the_data_catalog)
+
 # Community
 Tech partner
 - [Denodo and BI Tools](https://community.denodo.com/kb/en/view/document/Denodo%20and%20BI%20Tools?utm_source=community_getstarted&utm_medium=denodo_community&utm_campaign=getstarted)
