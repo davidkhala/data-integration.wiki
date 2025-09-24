@@ -8,6 +8,9 @@ current version: 9.3
 <img alt="gartner: data integration 2024" src="https://github.com/user-attachments/assets/13bf15da-e4bc-45af-9abb-24ab737ca67f" />
 https://www.denodo.com/en/document/analyst-report/gartner-magic-quadrant-data-integration-tools-2024
 
+## Database Adaptor
+Denodo 用于连接外部数据源
+- 即使是连接内部的 metadata database，Denodo 也通过一个 adapter 来访问它
 
 ## module: Scheduler
 The Scheduler module is a complementary tool that allows scheduling batch tasks using any of the former modules to automatically extract and filter data from several sources and export them to the desired format
@@ -20,7 +23,13 @@ Virtual DataPort Administration Tool
 - default credential
   - user: `admin`
   - password: `admin`
+- metadata database configuration
+  - 
 
+Metadata database
+- default to *Embedded Derby Server* (Apache Derby)
+- in case change in metadata database configuration, Denodo 不会自动帮你迁移原有 metadata 数据库中的内容到新的数据库。
+- suggest to use external db for production
 
 ## Data Marketplace
 [Docs](https://community.denodo.com/docs/html/browse/latest/en/vdp/data_catalog/introducing_the_data_catalog/introducing_the_data_catalog)
