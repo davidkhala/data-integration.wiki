@@ -5,6 +5,9 @@ A thick client for desktop
 
 current version: 9.3
 
+<img alt="gartner: data integration 2024" src="https://github.com/user-attachments/assets/13bf15da-e4bc-45af-9abb-24ab737ca67f" />
+- https://www.denodo.com/en/document/analyst-report/gartner-magic-quadrant-data-integration-tools-2024
+
 
 ## module: Scheduler
 The Scheduler module is a complementary tool that allows scheduling batch tasks using any of the former modules to automatically extract and filter data from several sources and export them to the desired format
