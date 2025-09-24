@@ -19,4 +19,5 @@ The Virtual DataPort module provides **real-time** integration of any relevant i
 
 # Community
 Tech partner
-- [Denodo and BI Tools](https://community.denodo.com/kb/en/view/document/Denodo%20and%20BI%20Tools?utm_source=community_getstarted&utm_medium=denodo_community&utm_campaign=getstarted)
+- [Denodo and BI Tools](https://community.denodo.com/kb/en/view/document/Denodo%20and%20BI%20Tools)
+- [Denodo Governance Bridge for Collibra](https://community.denodo.com/docs/html/document/denodoconnects/latest/en/Denodo%20Governance%20Bridge%20for%20Collibra%20-%20User%20Manual)
