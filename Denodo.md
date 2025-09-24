@@ -44,7 +44,10 @@ Tech partner
 ## Denodo Express
 the community edition
 - [download](https://community.denodo.com/express/download)
+- It requires a LICENSE FILE, which is free and renewable. Each renew grant access for 1 year 
 
 ## [Denodo Harbor Registry](https://harbor.open.denodo.com/harbor/projects)
 The public container registry
-- TODO: user guide
+- `docker login harbor.open.denodo.com` with the secret you can get from `USER PROFILE`
+
+
