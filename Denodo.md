@@ -30,6 +30,7 @@ Metadata database
 - default to *Embedded Derby Server* (Apache Derby)
 - in case change in metadata database configuration, Denodo 不会自动帮你迁移原有 metadata 数据库中的内容到新的数据库。
 - suggest to use external db for production
+  - drawback：会导致不能使用 Solution Manager 的无停机发布功能
 
 ## Data Marketplace
 [Docs](https://community.denodo.com/docs/html/browse/latest/en/vdp/data_catalog/introducing_the_data_catalog/introducing_the_data_catalog)
