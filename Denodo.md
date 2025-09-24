@@ -7,6 +7,11 @@ current version: 9.3
 
 <img alt="gartner: data integration 2024" src="https://github.com/user-attachments/assets/13bf15da-e4bc-45af-9abb-24ab737ca67f" />
 https://www.denodo.com/en/document/analyst-report/gartner-magic-quadrant-data-integration-tools-2024
+## Web service
+一种将虚拟视图或数据服务以web接口形式暴露出去的机制
+- support REST and SOAP
+- e.g. `http://<denodo-server>:9090/server/database/<view-name>`
+- managed in Denodo Design Studio 或 Admin Tool (TODO which?)
 
 ## Database Adaptor
 Denodo 用于连接外部数据源
