@@ -1,3 +1,5 @@
+[web](https://www.denodo.com/)
+
 A thick client for desktop
 - similar to Oracle Data Integrator
 
