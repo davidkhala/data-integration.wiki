@@ -2,7 +2,7 @@
 
 A thick client for desktop
 - similar to Oracle Data Integrator
-
+- written by java
 current version: 9.3
 
 <img alt="gartner: data integration 2024" src="https://github.com/user-attachments/assets/13bf15da-e4bc-45af-9abb-24ab737ca67f" />
@@ -17,13 +17,6 @@ The Scheduler module is a complementary tool that allows scheduling batch tasks 
 - disk size: 596MB
 ## module: Virtual DataPort
 The Virtual DataPort module provides **real-time** integration of any relevant information for the company, whatever its origin, format, and structure level.
-- disk size: 2.71 GB
-
-Virtual DataPort Administration Tool
-- default credential
-  - user: `admin`
-  - password: `admin`
-
 
 
 Metadata database
