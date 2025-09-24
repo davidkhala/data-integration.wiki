@@ -29,8 +29,9 @@ Virtual DataPort Administration Tool
 Metadata database
 - default to *Embedded Derby Server* (Apache Derby)
 - in case change in metadata database configuration, Denodo 不会自动帮你迁移原有 metadata 数据库中的内容到新的数据库。
-- suggest to use external db for production
-  - drawback：会导致不能使用 Solution Manager 的无停机发布功能
+- [Storing the Metadata on an External Database](https://community.denodo.com/docs/html/browse/9.3/en/vdp/administration/server_configuration/storing_catalog_on_external_database/storing_catalog_on_external_database#)
+  - This feature is disabled when accessing Design Studio from Agora since Agora automatically configures an external database.
+  - When enabled, you cannot use the features of the Solution Manager that promote the changes to each server of a cluster without downtime
 
 ## Data Marketplace
 [Docs](https://community.denodo.com/docs/html/browse/latest/en/vdp/data_catalog/introducing_the_data_catalog/introducing_the_data_catalog)
