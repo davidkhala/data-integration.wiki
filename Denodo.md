@@ -23,8 +23,8 @@ Virtual DataPort Administration Tool
 - default credential
   - user: `admin`
   - password: `admin`
-- metadata database configuration
-  - 
+
+
 
 Metadata database
 - default to *Embedded Derby Server* (Apache Derby)
