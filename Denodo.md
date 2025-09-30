@@ -1,4 +1,5 @@
 [web](https://www.denodo.com/)
+> logical data management platform
 
 A thick client for desktop
 - similar to Oracle Data Integrator
