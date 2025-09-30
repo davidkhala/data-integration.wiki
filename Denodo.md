@@ -3,6 +3,10 @@
 A thick client for desktop
 - similar to Oracle Data Integrator
 - written by java
+- only provide jdbc connect
+  - No http API
+- No sdk for any language
+
 current version: 9.3
 
 <img alt="gartner: data integration 2024" src="https://github.com/user-attachments/assets/13bf15da-e4bc-45af-9abb-24ab737ca67f" />
