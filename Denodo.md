@@ -5,7 +5,9 @@ A thick client for desktop
 - written by java
 - only provide jdbc connect
   - No http API
+  - Solution: Use Datagrip for connection to VDP
 - No sdk for any language
+
 
 current version: 9.3
 
