@@ -12,8 +12,10 @@ A thick client for desktop
 
 current version: 9.3
 
-<img alt="gartner: data integration 2024" src="https://github.com/user-attachments/assets/13bf15da-e4bc-45af-9abb-24ab737ca67f" />
 https://www.denodo.com/en/document/analyst-report/gartner-magic-quadrant-data-integration-tools-2024
+<img alt="gartner: data integration 2024" src="https://github.com/user-attachments/assets/13bf15da-e4bc-45af-9abb-24ab737ca67f" />
+
+
 ## Web service
 一种将虚拟视图或数据服务以web接口形式暴露出去的机制
 - support REST and SOAP
