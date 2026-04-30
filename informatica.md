@@ -7,5 +7,8 @@ Acquired by Salesforce in 18 Nov 2025
 - release PowerMart (1996)
   - The first enterprise ETL product across systems (ERP, CRM, silos)
 - IPO (1999)
-  - Advanced GUI, connector, stability
+  - Advanced GUI, connector, stability 
+
+Competitors
+- Oracle Warehouse Builder (Jan 2000)
 
